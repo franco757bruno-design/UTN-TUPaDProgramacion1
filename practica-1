@@ -1,0 +1,88 @@
+print ("Hola Mundo")
+
+
+
+nombre = input("ingrese su nombre ")
+print (f"Hola " + nombre + "!" )
+
+
+
+nombre = input( "ingrese su nombre " )
+apellido = input("ingrese su apellidon ")
+edad = input ("ingrese su edad ")
+reresidencia= input ("ingrese su residencia ")
+print (f"soy " + nombre + " " + apellido + ", tengo " + edad + ", y vivo en " + reresidencia  )
+
+
+
+
+
+radio = float (input("ingrese el radio del circulo: "))
+perimetro = float (radio * 2 * 3.14)
+area = float (radio ** 2 * 3.14)
+print (f"el perimetro es: " + str(perimetro) + " y el area es: " + str(area)  )
+
+
+
+
+
+segundo = int(input("ingrese los segundos: ")) 
+horas = float(segundo / 120)
+print (f"la cantidad de segundos en horas es: " + str(horas))
+
+
+
+
+numero = int(input("escriba su numero: "))
+print(f"1 * " + str(numero) + " =" + str(numero * 1) )
+print(f"2 * " + str(numero) + " =" + str(numero * 2) )
+print(f"3 * " + str(numero) + " =" + str(numero * 3) )
+print(f"4 * " + str(numero) + " =" + str(numero * 4) )
+print(f"5 * " + str(numero) + " =" + str(numero * 5) )
+print(f"6 * " + str(numero) + " =" + str(numero * 6) )
+print(f"7 * " + str(numero) + " =" + str(numero * 7) )
+print(f"8 * " + str(numero) + " =" + str(numero * 8) )
+print(f"9 * " + str(numero) + " =" + str(numero * 9) )
+print(f"10 * " + str(numero) + " =" + str(numero * 10) )
+
+
+
+
+
+numero1 = int(input("ingrese el primer numero "))
+numero2 = int(input("ingrese el segundo numero "))
+suma = 0
+multi = 0
+div = 0
+res = 0
+if numero1 != 0 and numero2 != 0:
+ suma = numero1 + numero2
+ multi = numero1 * numero2
+ div = numero1 / numero2
+ res = numero1 - numero2
+ print (f"la suma es: " + str(suma) + ", la resta es: " + str(res) + ", la division es: " + str(div) + ", la multiplicacion es: " + str(multi))
+else:
+ print ("numeros incorrectos")
+
+
+
+
+
+peso = float (input("ingrese su peso: "))
+altura = float (input("ingrese su altura: "))
+input(f"su indice de masa corporal es: " + str(peso/((altura)**2)) )
+
+
+
+
+tem = float(input("ingrese la temperatura en Celsius: "))
+print(f"la temperatura en Fahrenheit es: " + str(( 9 / 5 ) * tem + 32) )
+
+
+
+
+
+num1 = int(input("ingrese el primer numero: "))
+num2 = int(input("ingrese el segundo numero: "))
+num3 = int(input("ingrese el tercer numero: "))
+print (f"el promedio es: " + str(( num1 + num2 + num3 ) / 3 ))
